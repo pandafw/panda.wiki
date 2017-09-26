@@ -14,11 +14,12 @@ Panda是一个Java的开发框架，它可以帮你快速的建立一个WEB应�
 
  - [项目网站](https://pandafw.github.io/panda)
  - [演示网站](http://pandafw.tk)
- - [技术文档](https://github.com/pandafw/panda/blob/master/docs/Readme_en.md)
+ - [技术文档](https://github.com/pandafw/panda/blob/master/docs/Readme_zh.md)
 
 
 
-Panda フレームワークは企業むけ高品質な Java Web システムを効率的に開発するためのフレーム ワークである。設計、開発、保守全ての開発フェースに対し、開発コストを削減、品質を向上するために 設計されています。
+Pandaフレームワークは企業むけ高品質な Java Web システムを効率的に開発するためのフレームワークである。
+設計、開発、保守全ての開発フェースに対し、開発コストを削減、品質を向上するために設計されています。
 
  - [プロジェクトサイト](https://pandafw.github.io/panda)
  - [デモサイト](http://pandafw.tk)
